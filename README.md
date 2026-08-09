@@ -53,35 +53,102 @@ answer accuracy via a fixed generator.
 
 ## Setup
 
-Requires **Python 3.10+** and the [uv](https://docs.astral.sh/uv/) package manager.
+Requires **Python 3.14** (pinned in `.python-version`) and the
+[uv](https://docs.astral.sh/uv/) package manager.
 
 ```bash
-# 1) create the virtual environment
-uv venv
-
-# 2) add core dependencies (updates pyproject.toml + uv.lock)
-uv add sentence-transformers chromadb langchain-text-splitters \
-       pandas matplotlib tiktoken pypdf ragas
-
-# teammates then reproduce the exact environment with:
+# reproduce the exact environment from the committed lockfile
 uv sync
+```
+
+`uv sync` creates `.venv` and installs the pinned versions from `uv.lock`, so
+every teammate and the grader get an identical environment. To add a dependency,
+use `uv add <package>` (this updates both `pyproject.toml` and `uv.lock`) rather
+than `pip install`, and commit the updated lockfile.
+
+### API key
+
+Answer generation uses Groq via `langchain-groq`. Create a `.env` file in the
+repository root (it is gitignored — never commit it):
+
+```
+GROQ_API_KEY=<your key>
+```
+
+Retrieval-only experiments (Recall@K and the cost metrics) run entirely locally
+with `sentence-transformers`, so the key is only needed for the optional
+end-to-end answer-accuracy metric.
+
+### Dependencies
+
+| Purpose        | Package                                     |
+| -------------- | ------------------------------------------- |
+| Chunking       | `langchain`, `langchain-core`               |
+| PDF extraction | `pypdf`, `pymupdf`                          |
+| Embeddings     | `sentence-transformers` (local)             |
+| Vector store   | `chromadb`, `faiss-cpu`                     |
+| Generation     | `langchain-groq`                            |
+| Config         | `python-dotenv`                             |
+
+Two vector stores and two PDF parsers are installed for exploration, but the
+measured runs fix **one of each** — see [Experimental protocol](#experimental-protocol).
+
+---
+
+## Project layout
+
+The package uses the standard src layout and is built with the `uv_build`
+backend, so all importable code lives under `src/rag_chunking_benchmark/`:
+
+```
+src/rag_chunking_benchmark/    # package (importable, installed by uv sync)
+data/                          # corpus + questions.csv          (planned)
+results/                       # results.csv + figures           (planned)
+report/                        # IEEE/ACM final report           (planned)
 ```
 
 ## How to Run
 
+**Status: the pipeline is not implemented yet.** The commands below are the
+planned interface; only the placeholder entry point currently runs.
+
 ```bash
-# 1) run one baseline configuration end-to-end
-uv run python src/pipeline.py --strategy fixed --size 512 --overlap 0 --k 5
-
-# 2) run the full experiment sweep (writes results/results.csv)
-uv run python src/sweep.py
-
-# 3) build the comparison table and figures
-uv run python src/metrics.py --plot
+# currently working: placeholder entry point
+uv run rag-chunking-benchmark
 ```
 
-> Exact command names may change as the code evolves — keep this section in sync
-> so a grader can reproduce our numbers from a clean clone.
+```bash
+# planned: run one configuration end-to-end
+uv run rag-benchmark run --strategy fixed --size 512 --overlap 0 --k 5
+
+# planned: run the full experiment sweep (writes results/results.csv)
+uv run rag-benchmark sweep
+
+# planned: build the comparison table and figures
+uv run rag-benchmark report --plot
+```
+
+New commands are registered under `[project.scripts]` in `pyproject.toml`
+instead of being invoked by file path, so they work from any directory after
+`uv sync`.
+
+> Keep this section in sync as the code lands, so a grader can reproduce our
+> numbers from a clean clone.
+
+---
+
+## Experimental protocol
+
+This is a controlled experiment, not just a pipeline. **Only one factor varies
+per comparison.** The following are held constant across every run in a sweep,
+because changing any of them silently confounds the Recall@K numbers:
+
+- embedding model and its tokenizer (chunk sizes are specified in **tokens**, so
+  token counting must match the embedding model to be meaningful),
+- vector store and its distance metric,
+- PDF parser (different extractors produce different whitespace and therefore
+  different chunk boundaries),
+- retrieval depth K and the question set.
 
 ---
 
@@ -117,6 +184,6 @@ _(Full reference list in the report and in the literature-survey document.)_
 
 ## Acknowledgements & Academic Integrity
 
-Built with open-source tools (sentence-transformers, Chroma, LangChain,
-LlamaIndex). All external code, datasets, models, and papers are cited in the
-report. This work is submitted for CSE505, Summer 2026.
+Built with open-source tools (sentence-transformers, Chroma, FAISS, LangChain).
+All external code, datasets, models, and papers are cited in the report. This
+work is submitted for CSE505, Summer 2026.
