@@ -60,8 +60,20 @@ question set, and report the resulting coverage-versus-cost trade-off.
 ### Metrics
 
 Evidence **Recall@K** (headline), number of chunks/vectors, index storage,
-ingestion time, retrieval latency (p50/p95), and redundancy. Optional end-to-end
-answer accuracy via a fixed generator.
+ingestion time, retrieval latency (p50/p95), and redundancy.
+
+### Scope: retrieval only
+
+This project measures **retrieval**, and deliberately stops there. There is no
+generation stage — no LLM answers questions, and **no API key of any kind is
+required**. Recall@K is scored by matching retrieved chunks against
+hand-labelled gold passages, so every number is reproducible offline and
+deterministic.
+
+That is a design decision, not a shortcut. Chunking is a physical-design
+question about whether the right evidence can be found; putting a generator on
+top would mix retrieval quality with the generator's own behaviour and make the
+comparison harder to attribute, not easier.
 
 ---
 
@@ -80,18 +92,8 @@ every teammate and the grader get an identical environment. To add a dependency,
 use `uv add <package>` (this updates both `pyproject.toml` and `uv.lock`) rather
 than `pip install`, and commit the updated lockfile.
 
-### API key
-
-Answer generation uses Groq via `langchain-groq`. Create a `.env` file in the
-repository root (it is gitignored — never commit it):
-
-```
-GROQ_API_KEY=<your key>
-```
-
-Retrieval-only experiments (Recall@K and the cost metrics) run entirely locally
-with `sentence-transformers`, so the key is only needed for the optional
-end-to-end answer-accuracy metric.
+There is **no `.env` file and no API key step** — `uv sync` is the whole setup.
+Embeddings are computed locally by `sentence-transformers`.
 
 ### Dependencies
 
@@ -102,8 +104,6 @@ end-to-end answer-accuracy metric.
 | Embeddings         | `sentence-transformers` (local, no API needed)                  |
 | Vector store       | **`chromadb`**                                                  |
 | Metrics & figures  | `numpy`, `pandas`, `matplotlib`                                 |
-| Generation         | `langchain-groq` (optional answer-accuracy metric)              |
-| Config             | `python-dotenv`                                                 |
 | Notebooks          | `ipykernel` (VS Code Jupyter extension supplies the rest)       |
 | Unused (exploration) | `faiss-cpu`, `pymupdf`                                        |
 
@@ -131,8 +131,7 @@ report/                        # IEEE/ACM final report           (planned)
 ## How to Run — step by step
 
 The experiment ships as four Jupyter notebooks in `notebooks/`. Everything below
-runs **locally and offline**; no API key is required to reproduce the headline
-numbers.
+runs **locally and offline** — there is nothing to configure beyond `uv sync`.
 
 ### Step 1 — Install
 
@@ -242,7 +241,7 @@ data/
 |---|---|
 | `id` | unique row number |
 | `question` | the query sent to the retriever |
-| `answer_short` | the short factual answer (optional answer-accuracy check) |
+| `answer_short` | the short factual answer — kept for reference and for readers checking the labels by hand; **not** used in scoring |
 | `gold_doc` | which corpus document contains the answer |
 | `gold_passage` | the **exact** passage that answers the question |
 
