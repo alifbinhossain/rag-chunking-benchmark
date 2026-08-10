@@ -20,16 +20,10 @@ sentence-transformers>=5.7.0
 chromadb>=1.5.9
 faiss-cpu>=1.15.0
 
-# --- Generation (optional end-to-end answer metric) ------------------
-langchain-groq>=1.1.3
-
 # --- Metrics, tables, figures ---------------------------------------
 numpy>=2.5.2
 pandas>=3.0.5
 matplotlib>=3.11.1
-
-# --- Config ---------------------------------------------------------
-python-dotenv>=1.2.2
 
 # --- Notebook execution (VS Code Jupyter needs only ipykernel) -------
 ipykernel>=7.3.0
