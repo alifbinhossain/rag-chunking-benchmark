@@ -1,0 +1,434 @@
+[
+  {
+    "id": "1",
+    "question": "What does the word 'University' mean in the Disciplinary Code?",
+    "gold_doc": "disciplinary-code-for-students-2011.pdf",
+    "gold_passage": "'University' means East West University.",
+    "hit": true,
+    "hit_rank": 3,
+    "top_score": 0.6431452631950378
+  },
+  {
+    "id": "2",
+    "question": "What does the word 'Code' refer to in the statute?",
+    "gold_doc": "disciplinary-code-for-students-2011.pdf",
+    "gold_passage": "'Code' means the East West University Disciplinary Code for Students, 2010.",
+    "hit": true,
+    "hit_rank": 3,
+    "top_score": 0.4795650839805603
+  },
+  {
+    "id": "3",
+    "question": "Within what time must a complaint against a student be lodged with the Proctor?",
+    "gold_doc": "disciplinary-code-for-students-2011.pdf",
+    "gold_passage": "with the Proctor within three months from the last date of commission of the said misconduct/misconducts",
+    "hit": true,
+    "hit_rank": 1,
+    "top_score": 0.8527802228927612
+  },
+  {
+    "id": "4",
+    "question": "Is taking an examination through a proxy considered unfair means?",
+    "gold_doc": "disciplinary-code-for-students-2011.pdf",
+    "gold_passage": "Taking the examination through a proxy or becoming a proxy for any examinee.",
+    "hit": true,
+    "hit_rank": 1,
+    "top_score": 0.7050715088844299
+  },
+  {
+    "id": "5",
+    "question": "Is using a false name or student number in an examination an offence?",
+    "gold_doc": "disciplinary-code-for-students-2011.pdf",
+    "gold_passage": "The use of a false name, identity number or student number in an examination.",
+    "hit": true,
+    "hit_rank": 1,
+    "top_score": 0.705423891544342
+  },
+  {
+    "id": "6",
+    "question": "Is copying from another examinee treated as unfair means?",
+    "gold_doc": "disciplinary-code-for-students-2011.pdf",
+    "gold_passage": "Copying or attempt to copy from other examinee(s) or resorting to any other unfair means.",
+    "hit": true,
+    "hit_rank": 2,
+    "top_score": 0.6175971031188965
+  },
+  {
+    "id": "7",
+    "question": "What is one punishment the Disciplinary Committee may award for misconduct?",
+    "gold_doc": "disciplinary-code-for-students-2011.pdf",
+    "gold_passage": "(ii) Expulsion from the examination hall;",
+    "hit": false,
+    "hit_rank": null,
+    "top_score": 0.8577578067779541
+  },
+  {
+    "id": "8",
+    "question": "What power does an invigilator have if a student uses unfair means?",
+    "gold_doc": "disciplinary-code-for-students-2011.pdf",
+    "gold_passage": "the Invigilator may, during the examination, expel the said student from the examination hall forthwith",
+    "hit": true,
+    "hit_rank": 2,
+    "top_score": 0.7966814041137695
+  },
+  {
+    "id": "9",
+    "question": "When does the Disciplinary Code come into effect?",
+    "gold_doc": "disciplinary-code-for-students-2011.pdf",
+    "gold_passage": "it is approved by the Chancellor of East West University.",
+    "hit": true,
+    "hit_rank": null,
+    "top_score": 0.6373538970947266
+  },
+  {
+    "id": "10",
+    "question": "Within how many days must an appeal memorandum be submitted to the Registrar?",
+    "gold_doc": "disciplinary-code-for-students-2011.pdf",
+    "gold_passage": "submit the said memorandum of appeal with Registrar within seven days from the date of receipt of the order.",
+    "hit": true,
+    "hit_rank": 1,
+    "top_score": 0.8531798124313354
+  },
+  {
+    "id": "11",
+    "question": "How is 'Sexual Harassment' defined in the Disciplinary Code?",
+    "gold_doc": "disciplinary-code-for-students-2011.pdf",
+    "gold_passage": "'Sexual Harassment' means sexual harassment as defined in para-4 of the High Court's Directives given against Writ Petition No.5916 of 2008",
+    "hit": false,
+    "hit_rank": null,
+    "top_score": 0.7523732781410217
+  },
+  {
+    "id": "12",
+    "question": "What is one stated aim of the Student Disciplinary Code?",
+    "gold_doc": "disciplinary-code-for-students-2011.pdf",
+    "gold_passage": "upholding the name and reputation of the University",
+    "hit": true,
+    "hit_rank": 1,
+    "top_score": 0.71174156665802
+  },
+  {
+    "id": "13",
+    "question": "Under which Act and section is the statute made?",
+    "gold_doc": "disciplinary-code-for-students-2011.pdf",
+    "gold_passage": "under the strength of section 37 of the Private University Act, 2010",
+    "hit": true,
+    "hit_rank": 2,
+    "top_score": 0.5748436450958252
+  },
+  {
+    "id": "14",
+    "question": "Who has general supervision and control of students' discipline?",
+    "gold_doc": "disciplinary-code-for-students-2011.pdf",
+    "gold_passage": "The general supervision and control of students' discipline at the University vests with the Proctor",
+    "hit": true,
+    "hit_rank": 1,
+    "top_score": 0.5347162485122681
+  },
+  {
+    "id": "15",
+    "question": "Is aiding another student in adopting unfair means an offence?",
+    "gold_doc": "disciplinary-code-for-students-2011.pdf",
+    "gold_passage": "Aiding, abetting or assisting any other student in 'adopting unfair means' in any examination.",
+    "hit": true,
+    "hit_rank": 1,
+    "top_score": 0.6715103983879089
+  },
+  {
+    "id": "16",
+    "question": "What does 'Examination' include under the Code?",
+    "gold_doc": "disciplinary-code-for-students-2011.pdf",
+    "gold_passage": "'Examination' includes all assessments, whether written, oral or practical",
+    "hit": true,
+    "hit_rank": 3,
+    "top_score": 0.6805747151374817
+  },
+  {
+    "id": "17",
+    "question": "How many members does the EWU Sexual Harassment Complaint Committee have?",
+    "gold_doc": "sexual-harassment-prevention-policy.pdf",
+    "gold_passage": "The Complaints Committee will consist of seven members.",
+    "hit": true,
+    "hit_rank": 5,
+    "top_score": 0.8289768695831299
+  },
+  {
+    "id": "18",
+    "question": "Who will head the Complaints Committee?",
+    "gold_doc": "sexual-harassment-prevention-policy.pdf",
+    "gold_passage": "The head of the Complaints Committee will be a woman, if available.",
+    "hit": true,
+    "hit_rank": 4,
+    "top_score": 0.7091591954231262
+  },
+  {
+    "id": "19",
+    "question": "Within how many working days must a harassment complaint be lodged?",
+    "gold_doc": "sexual-harassment-prevention-policy.pdf",
+    "gold_passage": "The complaint has to be lodged with the EWU Complaint Committee within 30 working days of the occurrence.",
+    "hit": true,
+    "hit_rank": 1,
+    "top_score": 0.626014232635498
+  },
+  {
+    "id": "20",
+    "question": "The 30-day investigation period may be extended up to how many days?",
+    "gold_doc": "sexual-harassment-prevention-policy.pdf",
+    "gold_passage": "The period of 30 days may be extended up to 60 days where deemed necessary.",
+    "hit": true,
+    "hit_rank": 1,
+    "top_score": 0.6812633275985718
+  },
+  {
+    "id": "21",
+    "question": "Where is the complaint box located?",
+    "gold_doc": "sexual-harassment-prevention-policy.pdf",
+    "gold_passage": "located in the open lounge of the 4th floor of the administrative block of the University",
+    "hit": true,
+    "hit_rank": 4,
+    "top_score": 0.5748798847198486
+  },
+  {
+    "id": "22",
+    "question": "To whom does the Complaints Committee submit annual reports?",
+    "gold_doc": "sexual-harassment-prevention-policy.pdf",
+    "gold_passage": "The EWU Complaints Committee will submit annual reports to the UGC.",
+    "hit": true,
+    "hit_rank": 1,
+    "top_score": 0.7188689708709717
+  },
+  {
+    "id": "23",
+    "question": "How must a complainant's testimony be recorded?",
+    "gold_doc": "sexual-harassment-prevention-policy.pdf",
+    "gold_passage": "The testimony must be recorded following a camera-trial procedure.",
+    "hit": true,
+    "hit_rank": 1,
+    "top_score": 0.8100541830062866
+  },
+  {
+    "id": "24",
+    "question": "What happens to an accused student during the process?",
+    "gold_doc": "sexual-harassment-prevention-policy.pdf",
+    "gold_passage": "the accused will be suspended from all academic activities.",
+    "hit": true,
+    "hit_rank": 3,
+    "top_score": 0.7671276330947876
+  },
+  {
+    "id": "25",
+    "question": "Within how many working days must the investigation report go to the syndicate?",
+    "gold_doc": "sexual-harassment-prevention-policy.pdf",
+    "gold_passage": "submit the investigation report with recommendation within 30 working days to the syndicate of EWU",
+    "hit": true,
+    "hit_rank": 1,
+    "top_score": 0.5945491790771484
+  },
+  {
+    "id": "26",
+    "question": "Name one purpose of the sexual harassment policy.",
+    "gold_doc": "sexual-harassment-prevention-policy.pdf",
+    "gold_passage": "To specify an act of sexual harassment as a serious punishable offence",
+    "hit": true,
+    "hit_rank": 4,
+    "top_score": 0.7786508798599243
+  },
+  {
+    "id": "27",
+    "question": "What is one possible punishment for a student perpetrator?",
+    "gold_doc": "sexual-harassment-prevention-policy.pdf",
+    "gold_passage": "Rustication for two years and dissemination;",
+    "hit": true,
+    "hit_rank": 1,
+    "top_score": 0.7015355229377747
+  },
+  {
+    "id": "28",
+    "question": "Does the policy cover acts committed using cyberspace?",
+    "gold_doc": "sexual-harassment-prevention-policy.pdf",
+    "gold_passage": "The policy shall extend to acts of sexual harassment using cyber space when the victim or the perpetrator is related to EWU.",
+    "hit": true,
+    "hit_rank": 1,
+    "top_score": 0.6031773090362549
+  },
+  {
+    "id": "29",
+    "question": "Who bears the incidental cost of the complaint mechanism?",
+    "gold_doc": "sexual-harassment-prevention-policy.pdf",
+    "gold_passage": "The incidental cost of the complaint mechanism will be borne out of the EWU budget.",
+    "hit": true,
+    "hit_rank": 1,
+    "top_score": 0.7199103832244873
+  },
+  {
+    "id": "30",
+    "question": "Can a complaint be filed with a female committee member separately?",
+    "gold_doc": "sexual-harassment-prevention-policy.pdf",
+    "gold_passage": "A complainant can file the complaint with a female member of the Complaint Committee separately.",
+    "hit": true,
+    "hit_rank": 5,
+    "top_score": 0.7239396572113037
+  },
+  {
+    "id": "31",
+    "question": "On what scale is the CGPA measured?",
+    "gold_doc": "graduate-programs-instructions.pdf",
+    "gold_passage": "The CGPA is measured on a scale of 0.00-4.00.",
+    "hit": true,
+    "hit_rank": 1,
+    "top_score": 0.7183161973953247
+  },
+  {
+    "id": "32",
+    "question": "What minimum CGPA must students admitted from Fall 2023 onwards maintain for a Master's?",
+    "gold_doc": "graduate-programs-instructions.pdf",
+    "gold_passage": "students admitted from Fall 2023 and onwards must maintain a minimum CGPA of 2.60",
+    "hit": true,
+    "hit_rank": 1,
+    "top_score": 0.8566160798072815
+  },
+  {
+    "id": "33",
+    "question": "What minimum CGPA must students admitted up to Summer 2023 maintain for a Master's?",
+    "gold_doc": "graduate-programs-instructions.pdf",
+    "gold_passage": "students admitted up to Summer 2023 must maintain a minimum CGPA of 2.50",
+    "hit": true,
+    "hit_rank": 1,
+    "top_score": 0.8589515686035156
+  },
+  {
+    "id": "34",
+    "question": "What CGPA counts as good academic standing?",
+    "gold_doc": "graduate-programs-instructions.pdf",
+    "gold_passage": "Students with a CGPA of 2.75 or above are in good standing.",
+    "hit": true,
+    "hit_rank": 3,
+    "top_score": 0.6854849457740784
+  },
+  {
+    "id": "35",
+    "question": "What is the minimum credit registration each semester in graduate programs?",
+    "gold_doc": "graduate-programs-instructions.pdf",
+    "gold_passage": "Students in graduate programs must register for at least 6 credits in every semester.",
+    "hit": true,
+    "hit_rank": 1,
+    "top_score": 0.827541708946228
+  },
+  {
+    "id": "36",
+    "question": "Up to how long can the degree completion time limit be extended?",
+    "gold_doc": "graduate-programs-instructions.pdf",
+    "gold_passage": "this time limit may be extended up to five years",
+    "hit": true,
+    "hit_rank": 1,
+    "top_score": 0.619188666343689
+  },
+  {
+    "id": "37",
+    "question": "How many consecutive semesters is a student allowed on probation to raise the CGPA?",
+    "gold_doc": "graduate-programs-instructions.pdf",
+    "gold_passage": "allowed a maximum of two consecutive semesters to raise their CGPA to 2.50 or above",
+    "hit": true,
+    "hit_rank": 1,
+    "top_score": 0.9150972962379456
+  },
+  {
+    "id": "38",
+    "question": "Through which office is a leave of absence granted?",
+    "gold_doc": "graduate-programs-instructions.pdf",
+    "gold_passage": "A leave of absence is granted through the office of the Dean of Faculties.",
+    "hit": true,
+    "hit_rank": 1,
+    "top_score": 0.5737403631210327
+  },
+  {
+    "id": "39",
+    "question": "Can a student on probation take leave or drop a semester?",
+    "gold_doc": "graduate-programs-instructions.pdf",
+    "gold_passage": "Students who are on probation are not allowed to take leave of absence or drop a semester.",
+    "hit": true,
+    "hit_rank": 1,
+    "top_score": 0.7529690861701965
+  },
+  {
+    "id": "40",
+    "question": "How must a candidate apply for graduation?",
+    "gold_doc": "graduate-programs-instructions.pdf",
+    "gold_passage": "Candidates for graduation must apply for graduation THROUGH ONLINE from the EWU Student Portal",
+    "hit": true,
+    "hit_rank": 1,
+    "top_score": 0.5351712703704834
+  },
+  {
+    "id": "41",
+    "question": "How many times may a student retake a particular course?",
+    "gold_doc": "graduate-programs-instructions.pdf",
+    "gold_passage": "a student will be allowed to retake a particular course only once",
+    "hit": true,
+    "hit_rank": 1,
+    "top_score": 0.7869998812675476
+  },
+  {
+    "id": "42",
+    "question": "Are students who use the Retake Policy eligible for a Gold Medal?",
+    "gold_doc": "graduate-programs-instructions.pdf",
+    "gold_passage": "shall not be eligible for a Gold Medal / Award / Distinctions.",
+    "hit": true,
+    "hit_rank": 1,
+    "top_score": 0.687361478805542
+  },
+  {
+    "id": "43",
+    "question": "How late can a student arrive and still be allowed into the exam hall?",
+    "gold_doc": "examination-code-of-conduct.pdf",
+    "gold_passage": "Students arriving beyond 30 minutes after the start of the examination may not be permitted to enter the examination hall",
+    "hit": true,
+    "hit_rank": 1,
+    "top_score": 0.8184952139854431
+  },
+  {
+    "id": "44",
+    "question": "Can a student leave the exam hall within the first 30 minutes?",
+    "gold_doc": "examination-code-of-conduct.pdf",
+    "gold_passage": "Students should not leave the examination hall within 30 minutes of the examination.",
+    "hit": true,
+    "hit_rank": 1,
+    "top_score": 0.8552558422088623
+  },
+  {
+    "id": "45",
+    "question": "Where must students keep their bags and personal belongings during an exam?",
+    "gold_doc": "examination-code-of-conduct.pdf",
+    "gold_passage": "belongings in the designated area assigned by the invigilator before the exam begins",
+    "hit": true,
+    "hit_rank": 1,
+    "top_score": 0.851999819278717
+  },
+  {
+    "id": "46",
+    "question": "Is writing the answer script in pencil allowed?",
+    "gold_doc": "examination-code-of-conduct.pdf",
+    "gold_passage": "Writing in the answer script with a pencil is not allowed.",
+    "hit": true,
+    "hit_rank": 1,
+    "top_score": 0.7089367508888245
+  },
+  {
+    "id": "47",
+    "question": "Are caps or sunglasses allowed in the exam hall?",
+    "gold_doc": "examination-code-of-conduct.pdf",
+    "gold_passage": "Wearing caps or sunglasses in the examination hall is not permitted, except for valid medical or religious reasons.",
+    "hit": true,
+    "hit_rank": 1,
+    "top_score": 0.8990161418914795
+  },
+  {
+    "id": "48",
+    "question": "Under which section of the Disciplinary Code are unfair means punishable?",
+    "gold_doc": "examination-code-of-conduct.pdf",
+    "gold_passage": "will be treated as a punishable offense under Section 2.16 of the EWU Disciplinary Code.",
+    "hit": false,
+    "hit_rank": null,
+    "top_score": 0.7451140284538269
+  }
+]
