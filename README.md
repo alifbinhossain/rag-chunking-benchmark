@@ -101,67 +101,83 @@ The package uses the standard src layout and is built with the `uv_build`
 backend, so all importable code lives under `src/rag_chunking_benchmark/`:
 
 ```
+notebooks/                     # the experiment pipeline (01 -> 02 -> 03)
+data/corpus/                   # 4 EWU policy documents
+data/questions.csv             # 48 questions with gold evidence
+results/                       # results.csv + per-question records + figures
 src/rag_chunking_benchmark/    # package (importable, installed by uv sync)
-data/                          # corpus + questions.csv          (planned)
-results/                       # results.csv + figures           (planned)
 report/                        # IEEE/ACM final report           (planned)
 ```
 
 ## How to Run
 
-**Status: the pipeline is not implemented yet.** The commands below are the
-planned interface; only the placeholder entry point currently runs.
+The experiment runs as a sequence of notebooks in `notebooks/`. Run them in order:
 
 ```bash
-# currently working: placeholder entry point
-uv run rag-chunking-benchmark
+uv run jupyter lab          # or open the notebooks in VS Code
 ```
+
+| Notebook | What it does | Output |
+|---|---|---|
+| `00_reset.ipynb` | *(optional)* clears `results/` so everything is recomputed under current settings. Dry-run by default. | archived previous run |
+| `01_baseline.ipynb` | One configuration end-to-end: ingest -> chunk -> embed -> index -> retrieve -> score. Produces the first honest Recall@K. | one row in `results/results.csv` |
+| `02_sweep.ipynb` | Wraps the baseline in `run_config()` and sweeps every strategy x chunk size x overlap. Resume-safe. | one row per configuration |
+| `03_analysis.ipynb` | Comparison table, coverage-vs-cost trade-off figure, sensitivity plots, error analysis. *(next)* | figures + tables for the report |
+
+Analysis notebooks additionally require:
 
 ```bash
-# planned: run one configuration end-to-end
-uv run rag-benchmark run --strategy fixed --size 512 --overlap 0 --k 5
-
-# planned: run the full experiment sweep (writes results/results.csv)
-uv run rag-benchmark sweep
-
-# planned: build the comparison table and figures
-uv run rag-benchmark report --plot
+uv add pandas matplotlib
 ```
-
-New commands are registered under `[project.scripts]` in `pyproject.toml`
-instead of being invoked by file path, so they work from any directory after
-`uv sync`.
-
-> Keep this section in sync as the code lands, so a grader can reproduce our
-> numbers from a clean clone.
-
----
-
-## Experimental protocol
-
-This is a controlled experiment, not just a pipeline. **Only one factor varies
-per comparison.** The following are held constant across every run in a sweep,
-because changing any of them silently confounds the Recall@K numbers:
-
-- embedding model and its tokenizer (chunk sizes are specified in **tokens**, so
-  token counting must match the embedding model to be meaningful),
-- vector store and its distance metric,
-- PDF parser (different extractors produce different whitespace and therefore
-  different chunk boundaries),
-- retrieval depth K and the question set.
-
----
 
 ## Dataset
 
-- A small **example dataset** (4 documents, 12 questions with gold evidence) is
-  included to demonstrate the format.
-- The **full dataset** is a coherent corpus of ~50-200 documents with ~40-60
-  hand-labeled questions. See the report for the source and preprocessing.
-- Each `questions.csv` row pairs a question with the **exact gold passage** that
-  answers it, enabling objective Recall@K scoring.
+The corpus is a coherent set of **real East West University student-policy documents**, cleaned and
+structured from the original sources (the scanned harassment policy was re-OCR'd at 300 DPI).
 
----
+```
+data/
+├── corpus/                                       # 4 documents, 39 pages total
+│   ├── disciplinary-code-for-students-2011.pdf   # 26 pages
+│   ├── sexual-harassment-prevention-policy.pdf   #  9 pages
+│   ├── graduate-programs-instructions.pdf        #  3 pages
+│   └── examination-code-of-conduct.pdf           #  1 page
+└── questions.csv                                 # 48 questions with gold evidence
+```
+
+`questions.csv` is the hand-built answer key that makes Recall@K objective:
+
+| Column | Meaning |
+|---|---|
+| `id` | unique row number |
+| `question` | the query sent to the retriever |
+| `answer_short` | the short factual answer (optional answer-accuracy check) |
+| `gold_doc` | which corpus document contains the answer |
+| `gold_passage` | the **exact** passage that answers the question |
+
+Every `gold_passage` was verified to appear verbatim in its `gold_doc`. Matching during evaluation
+is done on normalized text (lowercased, whitespace collapsed, quotes/dashes straightened), because
+PDF extraction alters spacing and punctuation.
+
+## Results
+
+Each run appends one row to `results/results.csv` with both quality and cost metrics:
+
+`recall_at_k` · `n_chunks` · `avg_chunk_chars` · `chunking_s` · `embedding_s` · `indexing_s` ·
+`ingestion_s` · `p50_ms` · `p95_ms` · `index_mb` · `redundancy`
+
+Per-question outcomes are saved as `results/records_<strategy>_<size>_<overlap>.json` so the error
+analysis is reproducible.
+
+### Recomputing from scratch
+
+The sweep is resume-safe, so it skips configurations already present in `results.csv`. To force a
+full recompute (e.g. after changing a held-fixed control such as the embedding model, `TOP_K` or
+`HIT_THRESHOLD`), run **`notebooks/00_reset.ipynb`**.
+
+It defaults to a **dry run** — it lists what would be removed and changes nothing. Set
+`RESET_RESULTS = True` to apply. Files are archived to `results/_archive/<timestamp>/` rather than
+deleted, and `restore_archive()` in the same notebook undoes a reset.
 
 ## Deliverables
 
