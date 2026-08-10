@@ -1,0 +1,10 @@
+{
+  // Preselect the uv-managed environment so notebooks pick the right kernel.
+  // macOS/Linux: change to "${workspaceFolder}/.venv/bin/python".
+  // If this path does not resolve, VS Code falls back to auto-detecting .venv.
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
+
+  // Run each notebook with its own folder as the working directory, which is
+  // what the notebooks' PROJECT_ROOT detection expects.
+  "jupyter.notebookFileRoot": "${fileDirname}"
+}

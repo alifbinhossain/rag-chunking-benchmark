@@ -31,5 +31,5 @@ matplotlib>=3.11.1
 # --- Config ---------------------------------------------------------
 python-dotenv>=1.2.2
 
-# --- Notebook execution ---------------------------------------------
+# --- Notebook execution (VS Code Jupyter needs only ipykernel) -------
 ipykernel>=7.3.0

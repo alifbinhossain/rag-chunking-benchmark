@@ -1,0 +1,9 @@
+{
+  // VS Code prompts to install these when the folder is opened.
+  // The Jupyter extension drives ipykernel directly -- no JupyterLab
+  // or jupyter server package is used in this project.
+  "recommendations": [
+    "ms-python.python",
+    "ms-toolsai.jupyter"
+  ]
+}
