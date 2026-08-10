@@ -35,8 +35,13 @@ question set, and report the resulting coverage-versus-cost trade-off.
 
 ### What we compare
 
-- **Strategies (5):** `fixed` (baseline), `recursive`, `sentence`, `paragraph`,
-  `sliding` (window with overlap).
+- **Strategies (5):** `fixed` (structure-blind character blocks), `recursive`
+  (hierarchical separators), `sentence` (sentence boundaries), `paragraph`
+  (paragraph-first, with breaks restored after PDF extraction), `heading`
+  (structure-aware: numbered clauses and ALL-CAPS headings).
+  A *sliding window* is deliberately not a separate strategy — it is
+  definitionally fixed-size chunking with non-zero overlap, which the overlap
+  axis already covers.
 - **Knobs (sensitivity analysis):** chunk size {128, 256, 512, 1024}
   **characters** and overlap {0%, 15%, 30%} of the chunk size.
 - **Held fixed (controlled experiment):** embedding model
