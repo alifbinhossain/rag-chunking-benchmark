@@ -1,10 +1,35 @@
-langchain
-langchain-core
-langchain-community
-pypdf
-pymupdf
-sentence-transformers
-faiss-cpu
-chromadb
-langchain-groq
-python-dotenv
+# Mirror of [project.dependencies] in pyproject.toml.
+# pyproject.toml + uv.lock are the source of truth -- prefer `uv sync`.
+# This file exists for graders/teammates using plain pip:
+#     pip install -r requirement.txt
+
+# --- Chunking -------------------------------------------------------
+langchain>=1.3.14
+langchain-core>=1.5.3
+langchain-community>=0.4.2
+langchain-text-splitters>=1.1.2
+
+# --- PDF extraction -------------------------------------------------
+pypdf>=6.15.0
+pymupdf>=1.28.2
+
+# --- Embeddings (local) ---------------------------------------------
+sentence-transformers>=5.7.0
+
+# --- Vector stores --------------------------------------------------
+chromadb>=1.5.9
+faiss-cpu>=1.15.0
+
+# --- Generation (optional end-to-end answer metric) ------------------
+langchain-groq>=1.1.3
+
+# --- Metrics, tables, figures ---------------------------------------
+numpy>=2.5.2
+pandas>=3.0.5
+matplotlib>=3.11.1
+
+# --- Config ---------------------------------------------------------
+python-dotenv>=1.2.2
+
+# --- Notebook execution ---------------------------------------------
+ipykernel>=7.3.0
