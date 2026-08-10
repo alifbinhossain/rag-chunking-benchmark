@@ -1,28 +1,28 @@
 qid,question,gold_doc,hit_rate,runs
-48,Under which section of the Disciplinary Code are unfair means punishable?,examination-code-of-conduct.pdf,0.3333333333333333,60
-11,How is 'Sexual Harassment' defined in the Disciplinary Code?,disciplinary-code-for-students-2011.pdf,0.5166666666666667,60
-21,Where is the complaint box located?,sexual-harassment-prevention-policy.pdf,0.5166666666666667,60
-13,Under which Act and section is the statute made?,disciplinary-code-for-students-2011.pdf,0.5666666666666667,60
-29,Who bears the incidental cost of the complaint mechanism?,sexual-harassment-prevention-policy.pdf,0.6,60
-15,Is aiding another student in adopting unfair means an offence?,disciplinary-code-for-students-2011.pdf,0.6,60
-7,What is one punishment the Disciplinary Committee may award for misconduct?,disciplinary-code-for-students-2011.pdf,0.6,60
-27,What is one possible punishment for a student perpetrator?,sexual-harassment-prevention-policy.pdf,0.7333333333333333,60
+48,Under which section of the Disciplinary Code are unfair means punishable?,examination-code-of-conduct.pdf,0.11666666666666667,60
+11,How is 'Sexual Harassment' defined in the Disciplinary Code?,disciplinary-code-for-students-2011.pdf,0.35,60
+7,What is one punishment the Disciplinary Committee may award for misconduct?,disciplinary-code-for-students-2011.pdf,0.5,60
+27,What is one possible punishment for a student perpetrator?,sexual-harassment-prevention-policy.pdf,0.6,60
+21,Where is the complaint box located?,sexual-harassment-prevention-policy.pdf,0.6333333333333333,60
+15,Is aiding another student in adopting unfair means an offence?,disciplinary-code-for-students-2011.pdf,0.75,60
+29,Who bears the incidental cost of the complaint mechanism?,sexual-harassment-prevention-policy.pdf,0.75,60
 12,What is one stated aim of the Student Disciplinary Code?,disciplinary-code-for-students-2011.pdf,0.7666666666666667,60
-26,Name one purpose of the sexual harassment policy.,sexual-harassment-prevention-policy.pdf,0.8166666666666667,60
-8,What power does an invigilator have if a student uses unfair means?,disciplinary-code-for-students-2011.pdf,0.8166666666666667,60
-17,How many members does the EWU Sexual Harassment Complaint Committee have?,sexual-harassment-prevention-policy.pdf,0.8333333333333334,60
-22,To whom does the Complaints Committee submit annual reports?,sexual-harassment-prevention-policy.pdf,0.8333333333333334,60
-24,What happens to an accused student during the process?,sexual-harassment-prevention-policy.pdf,0.85,60
-9,When does the Disciplinary Code come into effect?,disciplinary-code-for-students-2011.pdf,0.8666666666666667,60
-18,Who will head the Complaints Committee?,sexual-harassment-prevention-policy.pdf,0.8666666666666667,60
+26,Name one purpose of the sexual harassment policy.,sexual-harassment-prevention-policy.pdf,0.7666666666666667,60
+8,What power does an invigilator have if a student uses unfair means?,disciplinary-code-for-students-2011.pdf,0.7666666666666667,60
+17,How many members does the EWU Sexual Harassment Complaint Committee have?,sexual-harassment-prevention-policy.pdf,0.7833333333333333,60
+13,Under which Act and section is the statute made?,disciplinary-code-for-students-2011.pdf,0.7833333333333333,60
+24,What happens to an accused student during the process?,sexual-harassment-prevention-policy.pdf,0.8,60
+18,Who will head the Complaints Committee?,sexual-harassment-prevention-policy.pdf,0.8166666666666667,60
+9,When does the Disciplinary Code come into effect?,disciplinary-code-for-students-2011.pdf,0.8166666666666667,60
+22,To whom does the Complaints Committee submit annual reports?,sexual-harassment-prevention-policy.pdf,0.8166666666666667,60
+1,What does the word 'University' mean in the Disciplinary Code?,disciplinary-code-for-students-2011.pdf,0.9,60
 16,What does 'Examination' include under the Code?,disciplinary-code-for-students-2011.pdf,0.9333333333333333,60
 30,Can a complaint be filed with a female committee member separately?,sexual-harassment-prevention-policy.pdf,0.9666666666666667,60
-2,What does the word 'Code' refer to in the statute?,disciplinary-code-for-students-2011.pdf,0.9666666666666667,60
+2,What does the word 'Code' refer to in the statute?,disciplinary-code-for-students-2011.pdf,0.9833333333333333,60
 3,Within what time must a complaint against a student be lodged with the Proctor?,disciplinary-code-for-students-2011.pdf,0.9833333333333333,60
-40,How must a candidate apply for graduation?,graduate-programs-instructions.pdf,0.9833333333333333,60
 28,Does the policy cover acts committed using cyberspace?,sexual-harassment-prevention-policy.pdf,0.9833333333333333,60
+40,How must a candidate apply for graduation?,graduate-programs-instructions.pdf,0.9833333333333333,60
 4,Is taking an examination through a proxy considered unfair means?,disciplinary-code-for-students-2011.pdf,1.0,60
-1,What does the word 'University' mean in the Disciplinary Code?,disciplinary-code-for-students-2011.pdf,1.0,60
 14,Who has general supervision and control of students' discipline?,disciplinary-code-for-students-2011.pdf,1.0,60
 10,Within how many days must an appeal memorandum be submitted to the Registrar?,disciplinary-code-for-students-2011.pdf,1.0,60
 19,Within how many working days must a harassment complaint be lodged?,sexual-harassment-prevention-policy.pdf,1.0,60

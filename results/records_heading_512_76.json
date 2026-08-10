@@ -6,7 +6,7 @@
     "gold_passage": "'University' means East West University.",
     "hit": true,
     "hit_rank": 1,
-    "top_score": 0.6908692717552185
+    "top_score": 0.6652652025222778
   },
   {
     "id": "2",
@@ -14,8 +14,8 @@
     "gold_doc": "disciplinary-code-for-students-2011.pdf",
     "gold_passage": "'Code' means the East West University Disciplinary Code for Students, 2010.",
     "hit": true,
-    "hit_rank": 5,
-    "top_score": 0.375507116317749
+    "hit_rank": 2,
+    "top_score": 0.46564579010009766
   },
   {
     "id": "3",
@@ -24,7 +24,7 @@
     "gold_passage": "with the Proctor within three months from the last date of commission of the said misconduct/misconducts",
     "hit": true,
     "hit_rank": 1,
-    "top_score": 0.7524828910827637
+    "top_score": 0.8289117217063904
   },
   {
     "id": "4",
@@ -33,7 +33,7 @@
     "gold_passage": "Taking the examination through a proxy or becoming a proxy for any examinee.",
     "hit": true,
     "hit_rank": 1,
-    "top_score": 0.5376752614974976
+    "top_score": 0.6733216643333435
   },
   {
     "id": "5",
@@ -42,7 +42,7 @@
     "gold_passage": "The use of a false name, identity number or student number in an examination.",
     "hit": true,
     "hit_rank": 1,
-    "top_score": 0.6734932661056519
+    "top_score": 0.6451757550239563
   },
   {
     "id": "6",
@@ -50,8 +50,8 @@
     "gold_doc": "disciplinary-code-for-students-2011.pdf",
     "gold_passage": "Copying or attempt to copy from other examinee(s) or resorting to any other unfair means.",
     "hit": true,
-    "hit_rank": 1,
-    "top_score": 0.5157842040061951
+    "hit_rank": 2,
+    "top_score": 0.6257307529449463
   },
   {
     "id": "7",
@@ -59,8 +59,8 @@
     "gold_doc": "disciplinary-code-for-students-2011.pdf",
     "gold_passage": "(ii) Expulsion from the examination hall;",
     "hit": true,
-    "hit_rank": 2,
-    "top_score": 0.6652059555053711
+    "hit_rank": 1,
+    "top_score": 0.7522192001342773
   },
   {
     "id": "8",
@@ -69,7 +69,7 @@
     "gold_passage": "the Invigilator may, during the examination, expel the said student from the examination hall forthwith",
     "hit": true,
     "hit_rank": 1,
-    "top_score": 0.6125931739807129
+    "top_score": 0.6265138387680054
   },
   {
     "id": "9",
@@ -77,8 +77,8 @@
     "gold_doc": "disciplinary-code-for-students-2011.pdf",
     "gold_passage": "it is approved by the Chancellor of East West University.",
     "hit": true,
-    "hit_rank": 1,
-    "top_score": 0.5602201819419861
+    "hit_rank": 2,
+    "top_score": 0.5987486839294434
   },
   {
     "id": "10",
@@ -87,7 +87,7 @@
     "gold_passage": "submit the said memorandum of appeal with Registrar within seven days from the date of receipt of the order.",
     "hit": true,
     "hit_rank": 1,
-    "top_score": 0.6462326049804688
+    "top_score": 0.8117449879646301
   },
   {
     "id": "11",
@@ -96,7 +96,7 @@
     "gold_passage": "'Sexual Harassment' means sexual harassment as defined in para-4 of the High Court's Directives given against Writ Petition No.5916 of 2008",
     "hit": false,
     "hit_rank": null,
-    "top_score": 0.7438026666641235
+    "top_score": 0.7669874429702759
   },
   {
     "id": "12",
@@ -104,17 +104,17 @@
     "gold_doc": "disciplinary-code-for-students-2011.pdf",
     "gold_passage": "upholding the name and reputation of the University",
     "hit": true,
-    "hit_rank": 3,
-    "top_score": 0.6149373650550842
+    "hit_rank": 1,
+    "top_score": 0.7214049100875854
   },
   {
     "id": "13",
     "question": "Under which Act and section is the statute made?",
     "gold_doc": "disciplinary-code-for-students-2011.pdf",
     "gold_passage": "under the strength of section 37 of the Private University Act, 2010",
-    "hit": false,
-    "hit_rank": null,
-    "top_score": 0.4389253258705139
+    "hit": true,
+    "hit_rank": 2,
+    "top_score": 0.5508524179458618
   },
   {
     "id": "14",
@@ -122,17 +122,17 @@
     "gold_doc": "disciplinary-code-for-students-2011.pdf",
     "gold_passage": "The general supervision and control of students' discipline at the University vests with the Proctor",
     "hit": true,
-    "hit_rank": 2,
-    "top_score": 0.5157148838043213
+    "hit_rank": 1,
+    "top_score": 0.6409414410591125
   },
   {
     "id": "15",
     "question": "Is aiding another student in adopting unfair means an offence?",
     "gold_doc": "disciplinary-code-for-students-2011.pdf",
     "gold_passage": "Aiding, abetting or assisting any other student in 'adopting unfair means' in any examination.",
-    "hit": false,
-    "hit_rank": null,
-    "top_score": 0.5278058648109436
+    "hit": true,
+    "hit_rank": 2,
+    "top_score": 0.5804206132888794
   },
   {
     "id": "16",
@@ -140,8 +140,8 @@
     "gold_doc": "disciplinary-code-for-students-2011.pdf",
     "gold_passage": "'Examination' includes all assessments, whether written, oral or practical",
     "hit": true,
-    "hit_rank": 2,
-    "top_score": 0.5886136293411255
+    "hit_rank": 1,
+    "top_score": 0.5477532744407654
   },
   {
     "id": "17",
@@ -150,7 +150,7 @@
     "gold_passage": "The Complaints Committee will consist of seven members.",
     "hit": true,
     "hit_rank": 1,
-    "top_score": 0.7841113805770874
+    "top_score": 0.8276562690734863
   },
   {
     "id": "18",
@@ -159,7 +159,7 @@
     "gold_passage": "The head of the Complaints Committee will be a woman, if available.",
     "hit": true,
     "hit_rank": 1,
-    "top_score": 0.5960558652877808
+    "top_score": 0.6693567037582397
   },
   {
     "id": "19",
@@ -168,7 +168,7 @@
     "gold_passage": "The complaint has to be lodged with the EWU Complaint Committee within 30 working days of the occurrence.",
     "hit": true,
     "hit_rank": 1,
-    "top_score": 0.6887283325195312
+    "top_score": 0.6532275676727295
   },
   {
     "id": "20",
@@ -176,8 +176,8 @@
     "gold_doc": "sexual-harassment-prevention-policy.pdf",
     "gold_passage": "The period of 30 days may be extended up to 60 days where deemed necessary.",
     "hit": true,
-    "hit_rank": 2,
-    "top_score": 0.4683126211166382
+    "hit_rank": 1,
+    "top_score": 0.5493310689926147
   },
   {
     "id": "21",
@@ -185,8 +185,8 @@
     "gold_doc": "sexual-harassment-prevention-policy.pdf",
     "gold_passage": "located in the open lounge of the 4th floor of the administrative block of the University",
     "hit": true,
-    "hit_rank": 2,
-    "top_score": 0.46931254863739014
+    "hit_rank": 3,
+    "top_score": 0.4903622269630432
   },
   {
     "id": "22",
@@ -194,8 +194,8 @@
     "gold_doc": "sexual-harassment-prevention-policy.pdf",
     "gold_passage": "The EWU Complaints Committee will submit annual reports to the UGC.",
     "hit": true,
-    "hit_rank": 2,
-    "top_score": 0.6449940800666809
+    "hit_rank": 3,
+    "top_score": 0.6559301018714905
   },
   {
     "id": "23",
@@ -203,8 +203,8 @@
     "gold_doc": "sexual-harassment-prevention-policy.pdf",
     "gold_passage": "The testimony must be recorded following a camera-trial procedure.",
     "hit": true,
-    "hit_rank": 2,
-    "top_score": 0.6677725315093994
+    "hit_rank": 1,
+    "top_score": 0.7870016098022461
   },
   {
     "id": "24",
@@ -212,8 +212,8 @@
     "gold_doc": "sexual-harassment-prevention-policy.pdf",
     "gold_passage": "the accused will be suspended from all academic activities.",
     "hit": true,
-    "hit_rank": 2,
-    "top_score": 0.6578446626663208
+    "hit_rank": 1,
+    "top_score": 0.6659377813339233
   },
   {
     "id": "25",
@@ -222,7 +222,7 @@
     "gold_passage": "submit the investigation report with recommendation within 30 working days to the syndicate of EWU",
     "hit": true,
     "hit_rank": 1,
-    "top_score": 0.6190773248672485
+    "top_score": 0.6140331029891968
   },
   {
     "id": "26",
@@ -230,8 +230,8 @@
     "gold_doc": "sexual-harassment-prevention-policy.pdf",
     "gold_passage": "To specify an act of sexual harassment as a serious punishable offence",
     "hit": true,
-    "hit_rank": 3,
-    "top_score": 0.7065718173980713
+    "hit_rank": 1,
+    "top_score": 0.7903252840042114
   },
   {
     "id": "27",
@@ -240,7 +240,7 @@
     "gold_passage": "Rustication for two years and dissemination;",
     "hit": true,
     "hit_rank": 3,
-    "top_score": 0.6557016372680664
+    "top_score": 0.6652207374572754
   },
   {
     "id": "28",
@@ -249,7 +249,7 @@
     "gold_passage": "The policy shall extend to acts of sexual harassment using cyber space when the victim or the perpetrator is related to EWU.",
     "hit": true,
     "hit_rank": 1,
-    "top_score": 0.5129208564758301
+    "top_score": 0.5265748500823975
   },
   {
     "id": "29",
@@ -258,7 +258,7 @@
     "gold_passage": "The incidental cost of the complaint mechanism will be borne out of the EWU budget.",
     "hit": false,
     "hit_rank": null,
-    "top_score": 0.5909396409988403
+    "top_score": 0.6493288278579712
   },
   {
     "id": "30",
@@ -266,8 +266,8 @@
     "gold_doc": "sexual-harassment-prevention-policy.pdf",
     "gold_passage": "A complainant can file the complaint with a female member of the Complaint Committee separately.",
     "hit": true,
-    "hit_rank": 2,
-    "top_score": 0.7208969593048096
+    "hit_rank": 3,
+    "top_score": 0.7683437466621399
   },
   {
     "id": "31",
@@ -276,7 +276,7 @@
     "gold_passage": "The CGPA is measured on a scale of 0.00-4.00.",
     "hit": true,
     "hit_rank": 1,
-    "top_score": 0.4471718668937683
+    "top_score": 0.6825779676437378
   },
   {
     "id": "32",
@@ -285,7 +285,7 @@
     "gold_passage": "students admitted from Fall 2023 and onwards must maintain a minimum CGPA of 2.60",
     "hit": true,
     "hit_rank": 1,
-    "top_score": 0.7175489068031311
+    "top_score": 0.853482723236084
   },
   {
     "id": "33",
@@ -294,7 +294,7 @@
     "gold_passage": "students admitted up to Summer 2023 must maintain a minimum CGPA of 2.50",
     "hit": true,
     "hit_rank": 1,
-    "top_score": 0.7254498600959778
+    "top_score": 0.8270910978317261
   },
   {
     "id": "34",
@@ -302,8 +302,8 @@
     "gold_doc": "graduate-programs-instructions.pdf",
     "gold_passage": "Students with a CGPA of 2.75 or above are in good standing.",
     "hit": true,
-    "hit_rank": 1,
-    "top_score": 0.545875072479248
+    "hit_rank": 4,
+    "top_score": 0.6674823760986328
   },
   {
     "id": "35",
@@ -312,7 +312,7 @@
     "gold_passage": "Students in graduate programs must register for at least 6 credits in every semester.",
     "hit": true,
     "hit_rank": 1,
-    "top_score": 0.5732876062393188
+    "top_score": 0.6789449453353882
   },
   {
     "id": "36",
@@ -320,8 +320,8 @@
     "gold_doc": "graduate-programs-instructions.pdf",
     "gold_passage": "this time limit may be extended up to five years",
     "hit": true,
-    "hit_rank": 2,
-    "top_score": 0.5427781343460083
+    "hit_rank": 1,
+    "top_score": 0.6752856373786926
   },
   {
     "id": "37",
@@ -330,7 +330,7 @@
     "gold_passage": "allowed a maximum of two consecutive semesters to raise their CGPA to 2.50 or above",
     "hit": true,
     "hit_rank": 1,
-    "top_score": 0.8817054629325867
+    "top_score": 0.8888058662414551
   },
   {
     "id": "38",
@@ -338,8 +338,8 @@
     "gold_doc": "graduate-programs-instructions.pdf",
     "gold_passage": "A leave of absence is granted through the office of the Dean of Faculties.",
     "hit": true,
-    "hit_rank": 1,
-    "top_score": 0.5334665179252625
+    "hit_rank": 2,
+    "top_score": 0.54664546251297
   },
   {
     "id": "39",
@@ -348,7 +348,7 @@
     "gold_passage": "Students who are on probation are not allowed to take leave of absence or drop a semester.",
     "hit": true,
     "hit_rank": 1,
-    "top_score": 0.7131978273391724
+    "top_score": 0.7841439843177795
   },
   {
     "id": "40",
@@ -357,7 +357,7 @@
     "gold_passage": "Candidates for graduation must apply for graduation THROUGH ONLINE from the EWU Student Portal",
     "hit": true,
     "hit_rank": 1,
-    "top_score": 0.3993709087371826
+    "top_score": 0.4498681426048279
   },
   {
     "id": "41",
@@ -366,7 +366,7 @@
     "gold_passage": "a student will be allowed to retake a particular course only once",
     "hit": true,
     "hit_rank": 1,
-    "top_score": 0.7169142961502075
+    "top_score": 0.7152499556541443
   },
   {
     "id": "42",
@@ -375,7 +375,7 @@
     "gold_passage": "shall not be eligible for a Gold Medal / Award / Distinctions.",
     "hit": true,
     "hit_rank": 1,
-    "top_score": 0.5996326804161072
+    "top_score": 0.661819338798523
   },
   {
     "id": "43",
@@ -384,7 +384,7 @@
     "gold_passage": "Students arriving beyond 30 minutes after the start of the examination may not be permitted to enter the examination hall",
     "hit": true,
     "hit_rank": 1,
-    "top_score": 0.610324501991272
+    "top_score": 0.7028461694717407
   },
   {
     "id": "44",
@@ -393,7 +393,7 @@
     "gold_passage": "Students should not leave the examination hall within 30 minutes of the examination.",
     "hit": true,
     "hit_rank": 1,
-    "top_score": 0.5990673303604126
+    "top_score": 0.7983993887901306
   },
   {
     "id": "45",
@@ -401,8 +401,8 @@
     "gold_doc": "examination-code-of-conduct.pdf",
     "gold_passage": "belongings in the designated area assigned by the invigilator before the exam begins",
     "hit": true,
-    "hit_rank": 2,
-    "top_score": 0.5203256011009216
+    "hit_rank": 1,
+    "top_score": 0.717973530292511
   },
   {
     "id": "46",
@@ -411,7 +411,7 @@
     "gold_passage": "Writing in the answer script with a pencil is not allowed.",
     "hit": true,
     "hit_rank": 1,
-    "top_score": 0.4875049591064453
+    "top_score": 0.5238440036773682
   },
   {
     "id": "47",
@@ -420,15 +420,15 @@
     "gold_passage": "Wearing caps or sunglasses in the examination hall is not permitted, except for valid medical or religious reasons.",
     "hit": true,
     "hit_rank": 1,
-    "top_score": 0.5961761474609375
+    "top_score": 0.6932212114334106
   },
   {
     "id": "48",
     "question": "Under which section of the Disciplinary Code are unfair means punishable?",
     "gold_doc": "examination-code-of-conduct.pdf",
     "gold_passage": "will be treated as a punishable offense under Section 2.16 of the EWU Disciplinary Code.",
-    "hit": false,
+    "hit": true,
     "hit_rank": null,
-    "top_score": 0.6207587122917175
+    "top_score": 0.6391060948371887
   }
 ]
