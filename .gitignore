@@ -6,9 +6,13 @@ dist/
 wheels/
 *.egg-info
 
+data/vector_store/*
+results/_archive/*
+
 # Virtual environments
 .venv
 .env
+
 
 # Claude Code
 CLAUDE.md
