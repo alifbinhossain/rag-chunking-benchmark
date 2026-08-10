@@ -35,13 +35,22 @@ question set, and report the resulting coverage-versus-cost trade-off.
 
 ### What we compare
 
-- **Strategies:** fixed-token (baseline), recursive, sentence-based,
-  paragraph-based, sliding-window (with overlap); optionally semantic and
-  parent-child.
-- **Knobs (sensitivity analysis):** chunk size {128, 256, 512, 1024} tokens and
-  overlap {0%, 15%, 30%}.
-- **Held fixed (controlled experiment):** embedding model, retrieval depth K,
-  vector store, and the question set.
+- **Strategies (5):** `fixed` (baseline), `recursive`, `sentence`, `paragraph`,
+  `sliding` (window with overlap).
+- **Knobs (sensitivity analysis):** chunk size {128, 256, 512, 1024}
+  **characters** and overlap {0%, 15%, 30%} of the chunk size.
+- **Held fixed (controlled experiment):** embedding model
+  (`all-MiniLM-L6-v2`), retrieval depth `TOP_K = 5`, vector store (ChromaDB,
+  cosine), PDF parser (`PyPDFLoader`), hit threshold `0.60`, seed `42`, and the
+  question set.
+
+5 strategies x 4 sizes x 3 overlaps = **60 configurations**.
+
+> **Note on units.** Chunk sizes are measured in **characters**, not tokens —
+> the pipeline uses LangChain's `CharacterTextSplitter` /
+> `RecursiveCharacterTextSplitter`, which count characters. The comparison stays
+> valid because the unit is identical across every strategy; just don't read
+> "512" as a token budget when writing the report.
 
 ### Metrics
 
@@ -81,17 +90,22 @@ end-to-end answer-accuracy metric.
 
 ### Dependencies
 
-| Purpose        | Package                                     |
-| -------------- | ------------------------------------------- |
-| Chunking       | `langchain`, `langchain-core`               |
-| PDF extraction | `pypdf`, `pymupdf`                          |
-| Embeddings     | `sentence-transformers` (local)             |
-| Vector store   | `chromadb`, `faiss-cpu`                     |
-| Generation     | `langchain-groq`                            |
-| Config         | `python-dotenv`                             |
+| Purpose            | Package                                                        |
+| ------------------ | -------------------------------------------------------------- |
+| Chunking           | `langchain-text-splitters`, `langchain`, `langchain-core`      |
+| PDF extraction     | **`pypdf`** (via `langchain-community`'s `PyPDFLoader`)         |
+| Embeddings         | `sentence-transformers` (local, no API needed)                  |
+| Vector store       | **`chromadb`**                                                  |
+| Metrics & figures  | `numpy`, `pandas`, `matplotlib`                                 |
+| Generation         | `langchain-groq` (optional answer-accuracy metric)              |
+| Config             | `python-dotenv`                                                 |
+| Notebooks          | `ipykernel` (VS Code Jupyter extension supplies the rest)       |
+| Unused (exploration) | `faiss-cpu`, `pymupdf`                                        |
 
-Two vector stores and two PDF parsers are installed for exploration, but the
-measured runs fix **one of each** — see [Experimental protocol](#experimental-protocol).
+`faiss-cpu` and `pymupdf` are installed but **not used by the measured runs** —
+the vector store and PDF parser are held fixed as control variables, so the
+pipeline commits to ChromaDB and `PyPDFLoader`. Swapping either invalidates
+comparison against previously recorded rows.
 
 ---
 
@@ -109,26 +123,98 @@ src/rag_chunking_benchmark/    # package (importable, installed by uv sync)
 report/                        # IEEE/ACM final report           (planned)
 ```
 
-## How to Run
+## How to Run — step by step
 
-The experiment runs as a sequence of notebooks in `notebooks/`. Run them in order:
+The experiment ships as four Jupyter notebooks in `notebooks/`. Everything below
+runs **locally and offline**; no API key is required to reproduce the headline
+numbers.
 
-```bash
-uv run jupyter lab          # or open the notebooks in VS Code
-```
-
-| Notebook | What it does | Output |
-|---|---|---|
-| `00_reset.ipynb` | *(optional)* clears `results/` so everything is recomputed under current settings. Dry-run by default. | archived previous run |
-| `01_baseline.ipynb` | One configuration end-to-end: ingest -> chunk -> embed -> index -> retrieve -> score. Produces the first honest Recall@K. | one row in `results/results.csv` |
-| `02_sweep.ipynb` | Wraps the baseline in `run_config()` and sweeps every strategy x chunk size x overlap. Resume-safe. | one row per configuration |
-| `03_analysis.ipynb` | Comparison table, coverage-vs-cost trade-off figure, sensitivity plots, error analysis. *(next)* | figures + tables for the report |
-
-Analysis notebooks additionally require:
+### Step 1 — Install
 
 ```bash
-uv add pandas matplotlib
+git clone <repo-url>
+cd rag-chunking-benchmark
+uv sync
 ```
+
+`uv sync` builds `.venv` from `uv.lock`, so you get byte-identical package
+versions. This downloads PyTorch, so expect a few minutes on first run.
+
+### Step 2 — Open the notebooks in VS Code
+
+We run the notebooks **inside VS Code** — not JupyterLab, not `jupyter notebook`
+in a browser. Everyone on the team uses the same setup so screenshots, kernel
+behaviour, and cell output all match.
+
+1. Install the **Python** and **Jupyter** extensions (Microsoft) in VS Code.
+2. Open this repository as a folder: **File → Open Folder…**
+3. Open `notebooks/01_baseline.ipynb`.
+4. Click **Select Kernel** (top right) → **Python Environments…** → choose the
+   project's own environment:
+   - Windows: `.venv\Scripts\python.exe`
+   - macOS/Linux: `.venv/bin/python`
+
+That interpreter is the one `uv sync` built, so it already has every dependency.
+Picking a global Python instead is the single most common cause of
+`ModuleNotFoundError` here.
+
+> No `jupyter` server package is installed, and none is needed — the VS Code
+> Jupyter extension talks to `ipykernel` directly. Don't run `uv run jupyter lab`;
+> it isn't a dependency of this project.
+
+### Step 3 — Run the notebooks in order
+
+Click **Run All** in the notebook toolbar and let each one finish before moving
+to the next. Every notebook is self-contained — it re-imports and re-defines
+what it needs — so they can be run in separate sessions or on separate machines.
+
+| # | Notebook | What it does | How long | Produces |
+|---|---|---|---|---|
+| 1 | `01_baseline.ipynb` | One configuration end-to-end (`fixed`, size 512, overlap 0): load PDFs → chunk → embed → index in Chroma → retrieve → score Recall@5. Start here to confirm the environment works. | under 1 min | 1 row in `results/results.csv` |
+| 2 | `02_sweep.ipynb` | The actual experiment. Calls `sweep()` over all 5 strategies x 4 sizes x 3 overlaps. | ~5 min | 60 rows + `results/records_*.json` |
+| 3 | `03_analysis.ipynb` | Reads `results.csv` and builds the comparison table, the coverage-vs-cost figure, sensitivity plots, and the error analysis. | seconds | `results/figures/*.png` + LaTeX tables |
+
+Timings are from the committed run: 152.7 s of total ingestion across all 60
+configurations (median 2.6 s each), plus scoring and latency measurement. Add
+~10 s of import overhead per fresh kernel, and the one-time model download.
+
+`00_reset.ipynb` is **not** part of the normal run — see
+[Recomputing from scratch](#recomputing-from-scratch).
+
+### Step 4 — Read the results
+
+After step 3 you have:
+
+- **`results/results.csv`** — one row per configuration, quality *and* cost
+  metrics side by side. This is the raw table behind every claim in the report.
+- **`results/figures/`** — `fig1_tradeoff.png` (the headline coverage-vs-cost
+  plot), `fig2_size_sensitivity.png`, `fig4_grid.png`.
+- **`results/records_<strategy>_<size>_<overlap>.json`** — per-question hit/miss
+  detail, so any single number in the table can be traced back to the questions
+  that produced it.
+- The tables printed inside `03_analysis.ipynb`, already formatted for the
+  report.
+
+### Speed and interruption
+
+- The sweep is **resume-safe**: it skips any configuration already present in
+  `results.csv`. If you interrupt it (or your machine sleeps), just re-run the
+  `sweep()` cell and it picks up where it stopped.
+- Keep **one kernel alive** across notebooks where you can. `sentence-transformers`
+  alone costs ~7 s to import, `torch` ~2 s, `chromadb` ~1 s; restarting the
+  kernel pays that again each time.
+- The first run downloads the `all-MiniLM-L6-v2` model (~90 MB) from Hugging
+  Face and caches it. That step — and only that step — needs internet.
+
+### Troubleshooting
+
+| Symptom | Cause and fix |
+|---|---|
+| `ModuleNotFoundError` | The notebook is on the wrong kernel. **Select Kernel → Python Environments…** and pick `.venv`, not a global Python. |
+| **Select Kernel** offers no `.venv` | `uv sync` has not been run, or VS Code needs a reload: **Ctrl+Shift+P → Developer: Reload Window**. |
+| First cell seems to hang | That is kernel startup (~2 s), not your code. `import os` is free. |
+| `sweep()` prints "skipping" and finishes instantly | Everything is already computed. Run `00_reset.ipynb` to force a recompute. |
+| Recall@K is 0.00 for every row | The corpus or `questions.csv` is missing or was moved — check `data/`. |
 
 ## Dataset
 
